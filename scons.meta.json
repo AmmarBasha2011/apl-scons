@@ -1,0 +1,16 @@
+{
+ "lib": "scons",
+ "published_words": 2058,
+ "published_funcs": 1951,
+ "published_consts": 107,
+ "dropped_syntax": 2,
+ "dropped_paths": [
+  "SCons.Tool.386asm.generate",
+  "SCons.Tool.386asm.exists"
+ ],
+ "reason": "path is not a valid Python expression (a module segment starting with a digit, or a path the parser rejects), so the word can never run",
+ "after_words": 2056,
+ "after_funcs": 1949,
+ "after_consts": 107,
+ "operation": "surgical drop, generated file edited in place, nothing else changed"
+}
