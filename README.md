@@ -24,7 +24,7 @@ pip install SCons
 
 ## الكلمات اللي بتضيفها
 
-**2058 عنصراً عربياً** (الدوال: 1951، الثوابت: 107).
+**2056 عنصراً عربياً** (الدوال: 1949، الثوابت: 107).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -291,8 +291,6 @@ pip install SCons
 | `S_كونس_تاسكماستير_دائماً_تاسك` | `SCons.Taskmaster.AlwaysTask` | دالة |
 | `S_كونس_تاسكماستير_دائماً_تاسك_نيدس_يكسيكوت` | `SCons.Taskmaster.AlwaysTask.needs_execute` | دالة |
 | `S_كونس_تاسكماستير_فرّغ_إحصاءات` | `SCons.Taskmaster.dump_stats` | دالة |
-| `S_كونس_تول_386_اسم_جينيرات` | `SCons.Tool.386asm.generate` | دالة |
-| `S_كونس_تول_386_اسم_يكسيستس` | `SCons.Tool.386asm.exists` | دالة |
 | `S_كونس_تول_D_كومون_D_ستاتيك_وبجيكت_يميتير` | `SCons.Tool.DCommon.DStaticObjectEmitter` | دالة |
 | `S_كونس_تول_D_كومون_D_شاريد_وبجيكت_يميتير` | `SCons.Tool.DCommon.DSharedObjectEmitter` | دالة |
 | `S_كونس_تول_D_كومون_D_وبجيكت_يميتير` | `SCons.Tool.DCommon.DObjectEmitter` | دالة |
