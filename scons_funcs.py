@@ -272,8 +272,6 @@ SCONS_FUNCS = {
     "S_كونس_تاسكماستير_دائماً_تاسك": "SCons.Taskmaster.AlwaysTask",
     "S_كونس_تاسكماستير_دائماً_تاسك_نيدس_يكسيكوت": "SCons.Taskmaster.AlwaysTask.needs_execute",
     "S_كونس_تاسكماستير_فرّغ_إحصاءات": "SCons.Taskmaster.dump_stats",
-    "S_كونس_تول_386_اسم_جينيرات": "SCons.Tool.386asm.generate",
-    "S_كونس_تول_386_اسم_يكسيستس": "SCons.Tool.386asm.exists",
     "S_كونس_تول_D_كومون_D_ستاتيك_وبجيكت_يميتير": "SCons.Tool.DCommon.DStaticObjectEmitter",
     "S_كونس_تول_D_كومون_D_شاريد_وبجيكت_يميتير": "SCons.Tool.DCommon.DSharedObjectEmitter",
     "S_كونس_تول_D_كومون_D_وبجيكت_يميتير": "SCons.Tool.DCommon.DObjectEmitter",
