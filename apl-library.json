@@ -1,20 +1,20 @@
 {
-  "name": "scons",
-  "package": "SCons",
-  "version": "1.0.0",
-  "title": "مكتبة scons — مكتبة SCons للغة APL للغة APL",
-  "description": "مكتبة SCons للغة APL. كلمات عربية للغة APL تلف حزمة SCons.",
-  "entry": "scons_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "SCons"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "scons"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-scons"
+ "name": "scons",
+ "package": "SCons",
+ "version": "1.0.0",
+ "title": "مكتبة scons للغة APL",
+ "description": "مكتبة SCons للغة APL. كلمات عربية للغة APL تلف حزمة SCons.",
+ "entry": "scons_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "SCons"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "scons"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-scons"
 }
