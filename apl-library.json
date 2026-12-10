@@ -3,7 +3,7 @@
  "package": "SCons",
  "version": "1.0.0",
  "title": "مكتبة scons للغة APL",
- "description": "مكتبة SCons للغة APL. كلمات عربية للغة APL تلف حزمة SCons.",
+ "description": "بناء المشاريع البرمجية بأسماء عربية: التبعيات والمخازن.",
  "entry": "scons_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
